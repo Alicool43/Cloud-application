@@ -1,0 +1,77 @@
+{
+    "widgets": [
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 0,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "view": "timeSeries",
+                "stacked": false,
+                "metrics": [
+                    [ "AWS/Lambda", "Invocations", "FunctionName", "Practice8Test" ]
+                ],
+                "region": "eu-north-1"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 6,
+            "y": 0,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "view": "timeSeries",
+                "stacked": false,
+                "metrics": [
+                    [ "AWS/Lambda", "Errors", "FunctionName", "Practice8Test" ]
+                ],
+                "region": "eu-north-1"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 12,
+            "y": 0,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "view": "timeSeries",
+                "stacked": false,
+                "metrics": [
+                    [ "AWS/Lambda", "Duration", "FunctionName", "Practice8Test" ]
+                ],
+                "region": "eu-north-1"
+            }
+        },
+        {
+            "type": "metric",
+            "x": 18,
+            "y": 0,
+            "width": 6,
+            "height": 6,
+            "properties": {
+                "view": "timeSeries",
+                "stacked": false,
+                "metrics": [
+                    [ "AWS/Lambda", "ConcurrentExecutions", "FunctionName", "Practice8Test" ]
+                ],
+                "region": "eu-north-1"
+            }
+        },
+        {
+            "type": "alarm",
+            "x": 0,
+            "y": 6,
+            "width": 6,
+            "height": 2,
+            "properties": {
+                "title": "",
+                "alarms": [
+                    "arn:aws:cloudwatch:eu-north-1:494945605963:alarm:Practice8-Lambda-Errors-Alarm"
+                ]
+            }
+        }
+    ]
+}
